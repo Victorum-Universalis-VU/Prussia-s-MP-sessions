@@ -14,6 +14,12 @@ base_manpower = 2
 trade_goods = fruit	      #Fruit farming region south of Warsaw
 hre = no
 
+1444.1.1 = {
+	owner = RAW
+	controller = RAW
+	add_core = RAW
+}
+
 #Province Modifiers
 add_permanent_province_modifier = {
     name = rich_black_soil

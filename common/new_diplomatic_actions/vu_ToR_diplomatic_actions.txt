@@ -348,37 +348,37 @@ vu_rein_subject_in = {
 				limit = {
 					government_rank = 6
 				}
-				total_development = 50
+				total_development = 30
 			}
 			else_if = {
 				limit = {
 					government_rank = 5
 				}
-				total_development = 40
+				total_development = 20
 			}
 			else_if = {
 				limit = {
 					government_rank = 4
 				}
-				total_development = 30
+				total_development = 15
 			}
 			else_if = {
 				limit = {
 					government_rank = 3
 				}
-				total_development = 25
+				total_development = 10
 			}
 			else_if = {
 				limit = {
 					government_rank = 2
 				}
-				total_development = 15
+				total_development = 5
 			}
 			else_if = {
 				limit = {
 					government_rank = 1
 				}
-				total_development = 10
+				total_development = 3
 			}
 		}
 	}

@@ -13,3 +13,9 @@ base_manpower = 2
 trade_goods = apiculture
 is_city = yes
 hre = no
+
+1444.1.1 = {
+	owner = VVW
+	controller = VVW
+	add_core = VVW
+}

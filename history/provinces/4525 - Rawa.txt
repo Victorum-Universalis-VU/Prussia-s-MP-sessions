@@ -14,5 +14,8 @@ base_production = 2
 base_manpower = 2
 is_city = yes
 
-#Claimants
-add_core = RAW
+1444.1.1 = {
+	owner = RAW
+	controller = RAW
+	add_core = RAW
+}

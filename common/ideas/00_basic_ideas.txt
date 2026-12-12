@@ -1111,6 +1111,85 @@ hussite_ideas = {
 	}
 }
 
+#methodist_ideas = {
+#	category = ADM
+#	trigger = {
+#		religion = orthodox
+#	}
+#	bonus = {
+#		missionaries = 1
+#	}
+#	the_wesleyan_teachings = {
+#		global_missionary_strength = 0.03
+#	}
+#	methodist_abstensionism = {
+#		global_trade_goods_size_modifier = 0.1
+#	}
+#	productive_people = {
+#		production_efficiency = 0.15
+#	}
+#	encourage_schools_of_thought = {
+#		technology_cost = -0.05
+#		idea_cost = -0.05
+#	}
+#	methodist_expansionism = {
+#		cb_on_religious_enemies = yes
+#	}
+#	encourage_civic_duties = {
+#		global_unrest = -2
+#	}
+#	cornerstone_of_an_empire = {
+#		core_creation = -0.15
+#	}
+#	ai_will_do = {
+#		factor = 1
+#		modifier = {
+#			#Major historical nations
+#			factor = 0.8
+#			NOT = {
+#				tag = SPA
+#				tag = ENG
+#				tag = GBR
+#				tag = POR
+#				tag = BAV
+#				#Overall cultural trends
+#				culture_group = iberian
+#				culture = bavarian
+#			}
+#		}
+#		modifier = {
+#			factor = 0.75
+#			NOT = {
+#				religious_unity = 0.5
+#			}
+#		}
+#		modifier = {
+#			factor = 0
+#			has_idea_group = humanist_ideas
+#		}
+#		modifier = {
+#			factor = 0.8
+#			is_lacking_institutions = yes
+#		}
+#		modifier = {
+#			factor = 0.9
+#			NOT = {
+#				has_idea_group = offensive_ideas
+#				has_idea_group = nationalism_ideas
+#				has_idea_group = theocracy_gov_ideas
+#				has_idea_group = spy_ideas
+#			}
+#		}
+#		modifier = {
+#			factor = 0.5
+#			OR = {
+#				has_idea_group = society_ideas
+#				has_idea_group = defensive_ideas
+#			}
+#		}
+#	}
+#}
+
 
 
 ###################################

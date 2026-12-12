@@ -14,5 +14,11 @@ base_production = 1
 base_manpower = 2 
 is_city = yes
 
+1444.1.1 = {
+	owner = PLK
+	controller = PLK
+	add_core = PLK
+}
+
 #Buildings
 fort_15th = yes

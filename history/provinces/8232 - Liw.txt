@@ -13,8 +13,11 @@ capital = "Liw"
 is_city = yes
 hre = no
 
-#Claimants
-add_core = MAZ
+1444.1.1 = {
+	owner = VVW
+	controller = VVW
+	add_core = VVW
+}
 
 
 #Special Modifiers

@@ -1357,6 +1357,7 @@ RAW = "countries/Rawa.txt"
 SDZ = "countries/Sandomierz.txt"
 SRZ = "countries/Sieradz.txt"
 SWR = "countries/Siewerz.txt"
+VVW = "countries/Voivodeship_of_Warsaw.txt"
 
 #Lithuania
 BVI = "countries/Bishopric_of_Vilnius.txt"

@@ -13,3 +13,9 @@ base_production = 1
 base_manpower = 2
 trade_goods = naval_supplies
 hre = no
+
+1444.1.1 = {
+	owner = PLK
+	controller = PLK
+	add_core = PLK
+}

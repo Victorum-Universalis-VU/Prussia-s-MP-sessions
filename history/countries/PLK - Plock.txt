@@ -8,3 +8,15 @@ unit_type = eastern
 religion = catholic
 primary_culture = polish
 capital = 256 #Plock
+
+1426.1.1 = {
+	monarch = {
+		name = "Wladyslaw I"
+		dynasty = "Piast"
+		birth_date = 1409.1.1
+		dip = 5
+		adm = 3
+		mil = 4
+	}
+	clear_scripted_personalities = yes
+}

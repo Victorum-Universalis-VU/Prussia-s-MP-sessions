@@ -70,7 +70,23 @@ dependency = {
 dependency = {
     subject_type = polish_duchy
     first = POL
-    second = MAZ
+    second = VVW
+    start_date = 1444.1.1
+    end_date = 1526.3.9
+}
+
+dependency = {
+    subject_type = polish_duchy
+    first = POL
+    second = PLK
+    start_date = 1444.1.1
+    end_date = 1526.3.9
+}
+
+dependency = {
+    subject_type = polish_duchy
+    first = POL
+    second = RAW
     start_date = 1444.1.1
     end_date = 1526.3.9
 }
